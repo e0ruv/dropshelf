@@ -1,0 +1,5 @@
+# local test scripts, screenshots, scratch files
+work/
+__pycache__/
+*.pyc
+.DS_Store

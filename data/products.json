@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "store": "ENP STORE",
+    "updated_at": "2026-12-25",
+    "note": "가격과 상태는 각 제품 페이지 기준입니다. 상태가 '테스트 모드'이거나 '출시 준비 중'인 제품은 실제 결제가 아직 열리지 않았습니다."
+  },
+  "categories": ["전체", "오디오·AI", "생활·웹 앱", "디자인", "큐레이션"],
+  "products": [
+    {
+      "id": "enp-rvc-pro",
+      "name": "ENP RVC Pro",
+      "category": "오디오·AI",
+      "status": "test_mode",
+      "status_label": "테스트 모드",
+      "price": "₩11,900 / 월",
+      "price_note": "월 ₩11,900 · Polar 결제 심사 중(테스트 모드)",
+      "featured": true,
+      "art": "rvc",
+      "summary": "AI 커버·보컬 분리를 무제한으로. 무손실 WAV 내보내기와 5단 보컬 믹싱 전체 기능을 여는 ENP RVC 월 구독.",
+      "description": "ENP RVC는 곡에서 보컬을 분리하고, 내 목소리 모델로 AI 커버를 만들고, MR까지 자동으로 믹싱하는 웹 스튜디오입니다. Pro 구독은 일일 사용 제한을 없애고 고음질 WAV 저장과 전체 프리셋·5단 믹싱을 열어 줍니다.",
+      "highlights": [
+        "무제한 실행",
+        "WAV 무손실 내보내기",
+        "선별 프리셋 4종 + 5단 믹싱 전체",
+        "Polar 라이선스 키 자동 발급"
+      ],
+      "features": [
+        {
+          "title": "무제한 실행",
+          "desc": "Free의 하루 1회 제한 없이 분리·학습·변환을 계속 실행합니다."
+        },
+        {
+          "title": "WAV 무손실 내보내기",
+          "desc": "WAV 24-bit 48 kHz · 16-bit 44.1 kHz로 결과물을 저장합니다."
+        },
+        {
+          "title": "선별 프리셋 4종 + 5단 믹싱 전체",
+          "desc": "K-POP · 발라드 · 힙합/트랩 · 라이브 홀 프리셋과 Tune · EQ · Comp · Space 전체 체인을 엽니다."
+        },
+        {
+          "title": "Polar 라이선스 키 자동 발급",
+          "desc": "구독 후 발급되는 라이선스 키를 ENP RVC 앱에 입력하면 Pro가 활성화됩니다."
+        }
+      ],
+      "notes": [
+        "현재 Polar 결제 심사 중(테스트 모드)입니다. 정식 오픈 전에는 실제 청구·라이선스 발급이 정상 동작하지 않을 수 있습니다.",
+        "월 ₩11,900 (VAT 포함) 정기 구독 · 언제든 해지할 수 있습니다.",
+        "무료(Free)로도 하루 1회, MP3 96 kbps, 기본 프리셋을 써 볼 수 있습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/enp-rvc/",
+        "checkout": "https://buy.polar.sh/polar_cl_bvwEWr48znpkVRxnUSXq53okSCjd1yzLQEPXC1UBX4M"
+      },
+      "cta": {
+        "detail": "상세 보기",
+        "checkout": "구독하기 (테스트 모드)"
+      }
+    },
+    {
+      "id": "wavekit",
+      "name": "WaveKit",
+      "category": "오디오·AI",
+      "status": "free",
+      "status_label": "무료 공개",
+      "price": "₩0 무료",
+      "price_note": "₩0 · 무료 공개",
+      "art": "audio",
+      "summary": "파일을 올리면 브라우저 안에서 끝나는 무료 오디오 도구. BPM·키를 측정하고 MP3/WAV로 변환·노멀라이즈합니다.",
+      "description": "WaveKit은 BPM 측정과 탭 템포, 오디오 포맷 변환·트리밍·노멀라이즈, 간이 음량 분석까지 한 페이지에서 처리하는 무료 웹 도구입니다. 업로드한 파일은 서버로 전송되지 않고 기기 브라우저 안에서만 처리됩니다.",
+      "highlights": [
+        "브라우저 BPM·키 측정",
+        "MP3/WAV 변환·노멀라이즈",
+        "서버 전송 없음"
+      ],
+      "features": [
+        {
+          "title": "BPM 측정기",
+          "desc": "오디오 파일의 박자를 분석하고, 탭 템포로 직접 두드려 BPM을 잴 수도 있습니다."
+        },
+        {
+          "title": "포맷 변환·편집",
+          "desc": "구간 자르기, 페이드 인/아웃, 피크 노멀라이즈 후 WAV 또는 MP3로 내보냅니다."
+        },
+        {
+          "title": "간이 음량·키 분석",
+          "desc": "RMS·Peak 음량과 클리핑 경고, 참고용 키 추정값을 보여 줍니다."
+        },
+        {
+          "title": "서버 전송 없음",
+          "desc": "서버도 API 키도 없이 100% 브라우저 Web Audio API로만 동작합니다."
+        }
+      ],
+      "notes": [
+        "키 추정값은 참고용이며 스튜디오급 정확도를 보장하지 않습니다.",
+        "업로드한 파일은 기기 밖으로 전송되지 않습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/wavekit/"
+      },
+      "cta": {
+        "detail": "무료로 열기"
+      }
+    },
+    {
+      "id": "enp-piggy",
+      "name": "enp-piggy 저축 트래커 템플릿",
+      "category": "생활·웹 앱",
+      "status": "free",
+      "status_label": "무료 공개",
+      "price": "₩0 무료 공개",
+      "price_note": "₩0 · 무료 공개",
+      "art": "piggy",
+      "summary": "목표 금액과 하루 저축액을 넣으면 도달일까지 자동으로 계산해 주는 저축 트래커입니다.",
+      "description": "목표 금액과 하루 저축액을 정하면 남은 기간과 도달일을 자동으로 계산해 주는 저축 트래커입니다. 모바일 PWA로 홈 화면에 추가해 앱처럼 쓸 수 있습니다.",
+      "highlights": [
+        "목표액·일일 저축액·도달일 자동 계산",
+        "모바일 PWA"
+      ],
+      "features": [
+        {
+          "title": "도달일 자동 계산",
+          "desc": "목표액·일일 저축액·시작일을 바꾸면 남은 일수와 도달일을 바로 다시 계산합니다."
+        },
+        {
+          "title": "모바일 PWA",
+          "desc": "아이폰 홈 화면에 추가해 앱처럼 열 수 있습니다."
+        }
+      ],
+      "notes": [
+        "무료로 공개된 템플릿이며, 사이트에서 바로 쓸 수 있습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/enp-piggy/"
+      },
+      "cta": {
+        "detail": "무료로 열기"
+      }
+    },
+    {
+      "id": "enp-travel",
+      "name": "enp-travel 보딩패스 버킷리스트 템플릿",
+      "category": "생활·웹 앱",
+      "status": "free",
+      "status_label": "무료 공개",
+      "price": "₩0 무료 공개",
+      "price_note": "₩0 · 무료 공개",
+      "art": "travel",
+      "summary": "다녀온 곳과 가고 싶은 곳을 보딩패스 카드로 모으는 여행 버킷리스트입니다.",
+      "description": "여행지를 보딩패스 모양 카드로 정리하고, 카드마다 사진·영상을 원본 그대로 모아 두고, 예상 경비를 계산하는 여행 버킷리스트 웹앱입니다.",
+      "highlights": [
+        "보딩패스 카드 UI",
+        "사진·영상 원본 저장",
+        "경비 계산"
+      ],
+      "features": [
+        {
+          "title": "보딩패스 카드 UI",
+          "desc": "다녀온 곳과 가고 싶은 곳을 공항 코드·국기·연도가 들어간 보딩패스 카드로 보여 줍니다."
+        },
+        {
+          "title": "사진·영상 원본 저장",
+          "desc": "여행지마다 사진과 영상을 압축하지 않은 원본 그대로 모아 두고 갤러리로 봅니다."
+        },
+        {
+          "title": "경비 계산",
+          "desc": "가고 싶은 도시의 예상 경비를 모아 남은 총액을 계산합니다."
+        }
+      ],
+      "notes": [
+        "무료로 공개된 템플릿이며, 사이트에서 바로 쓸 수 있습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/enp-travel/"
+      },
+      "cta": {
+        "detail": "무료로 열기"
+      }
+    },
+    {
+      "id": "enp-spend",
+      "name": "enp-spend 월 지출 트래커 템플릿",
+      "category": "생활·웹 앱",
+      "status": "free",
+      "status_label": "무료 공개",
+      "price": "₩0 무료 공개",
+      "price_note": "₩0 · 무료 공개",
+      "art": "spend",
+      "summary": "구독료·통신비·대출 이자처럼 매달 나가는 고정지출을 한 달 단위로 정리하는 지출 트래커입니다.",
+      "description": "구독료·통신비·대출 이자 같은 매달 나가는 돈을 결제일과 함께 적어 두고, 이번 달 남은 납부액과 결제 일정을 한눈에 보는 지출 관리 웹앱입니다. 초간단 모바일 UI로 만들었습니다.",
+      "highlights": [
+        "월별 지출 한눈에 관리",
+        "초간단 모바일 UI"
+      ],
+      "features": [
+        {
+          "title": "월별 지출 대시보드",
+          "desc": "이번 달 남은 납부액·총액과 월 평균, 다음 결제를 한 화면에서 보여 줍니다."
+        },
+        {
+          "title": "결제 일정·납부 체크",
+          "desc": "월간 캘린더와 타임라인으로 결제일을 보고, 납부 완료를 원탭으로 체크합니다."
+        },
+        {
+          "title": "초간단 모바일 UI",
+          "desc": "아이폰 화면에 맞춘 단순한 구성으로 웹앱(PWA)처럼 씁니다."
+        }
+      ],
+      "notes": [
+        "무료로 공개된 템플릿이며, 사이트에서 바로 쓸 수 있습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/enp-spend/"
+      },
+      "cta": {
+        "detail": "무료로 열기"
+      }
+    },
+    {
+      "id": "vocal-preset-pack-vol1",
+      "name": "보컬 믹싱 프리셋 팩 Vol.1",
+      "category": "오디오·AI",
+      "status": "coming_soon",
+      "status_label": "출시 준비 중",
+      "price": "출시 준비 중",
+      "price_note": "가격 미정 · 전역 후 정식 오픈 예정",
+      "art": "preset",
+      "summary": "ENP RVC의 5단 보컬 믹싱 체인을 장르별 프리셋으로 묶어 낼 Vol.1. 전역 후 정식 오픈 예정입니다.",
+      "description": "ENP RVC에서 쓰는 Tune · EQ · Comp · Space 보컬 믹싱 체인을 장르별 프리셋으로 정리해 배포할 계획입니다. 출시 전까지 구성과 가격은 확정되지 않았습니다.",
+      "highlights": [
+        "전역 후 정식 오픈 예정",
+        "가격·구성 미정"
+      ],
+      "features": [
+        {
+          "title": "보컬 믹싱 체인 프리셋 (예정)",
+          "desc": "Tune · EQ · Comp · Space 5단 체인을 장르별 시작점으로 묶는 것을 준비하고 있습니다."
+        },
+        {
+          "title": "Vol.1 구성 (예정)",
+          "desc": "출시 시 구성과 가격을 이 페이지에서 공개합니다."
+        }
+      ],
+      "notes": [
+        "아직 출시되지 않았습니다. 전역 후 정식 오픈 예정이며, 결제 버튼이 없습니다.",
+        "구성·가격은 확정되는 대로 업데이트됩니다."
+      ],
+      "links": {},
+      "cta": {
+        "disabled": "준비 중 · 전역 후 정식 오픈 예정"
+      }
+    },
+    {
+      "id": "chrome-street-mockup-pack",
+      "name": "3D 크롬·스트릿 그래픽 목업 팩",
+      "category": "디자인",
+      "status": "coming_soon",
+      "status_label": "출시 준비 중",
+      "price": "출시 준비 중",
+      "price_note": "가격 미정 · 출시 준비 중",
+      "art": "mockup",
+      "summary": "ORVELL의 3D 리퀴드 크롬 그래픽과 스트릿 의류 목업에서 출발한 디자인 팩을 준비 중입니다.",
+      "description": "ORVELL 브랜드 작업에서 만든 3D 리퀴드 크롬 그래픽과 스트릿 의류 목업을 묶어 배포할 예정입니다. 현재는 ORVELL 쇼케이스에서 스타일만 미리 볼 수 있습니다.",
+      "highlights": [
+        "3D 리퀴드 크롬 그래픽",
+        "스트릿 의류 목업 (예정)",
+        "ORVELL 쇼케이스 스타일 미리보기"
+      ],
+      "features": [
+        {
+          "title": "3D 리퀴드 크롬 그래픽 (예정)",
+          "desc": "ORVELL 쇼케이스에 공개된 인터로킹 링크 심볼 계열의 리퀴드 크롬 스타일입니다."
+        },
+        {
+          "title": "스트릿 의류 목업 (예정)",
+          "desc": "후디·오버사이즈 티셔츠 같은 스트릿 의류 목업 시안을 묶어 낼 예정입니다."
+        },
+        {
+          "title": "스타일 미리보기",
+          "desc": "ORVELL 쇼케이스에서 먼저 스타일을 확인할 수 있습니다."
+        }
+      ],
+      "notes": [
+        "아직 출시되지 않았습니다. 가격·구성은 확정되지 않았습니다.",
+        "'스타일 미리보기'는 판매 페이지가 아니라 ORVELL 쇼케이스입니다."
+      ],
+      "links": {
+        "preview": "https://e0ruv.github.io/orvell/"
+      },
+      "cta": {
+        "preview": "스타일 미리보기",
+        "disabled": "준비 중"
+      }
+    },
+    {
+      "id": "airadar",
+      "name": "AIRadar",
+      "category": "큐레이션",
+      "status": "free",
+      "status_label": "무료 공개",
+      "price": "₩0 무료",
+      "price_note": "₩0 · 무료 공개",
+      "art": "radar",
+      "summary": "직접 확인한 무료 AI 도구·오픈소스·무료 플랜을 모아 둔 큐레이션 허브입니다.",
+      "description": "AIRadar는 오디오·음악, 이미지·영상, 코딩·웹, 디자인·생산성 카테고리로 무료로 쓸 수 있는 AI 도구와 오픈소스 프로젝트를 정리해 둔 디렉터리입니다. 각 항목의 무료 조건과 확인 날짜를 함께 표시합니다.",
+      "highlights": [
+        "무료 AI 도구·무료 플랜 큐레이션",
+        "카테고리·가격 필터와 검색",
+        "확인 날짜 표시"
+      ],
+      "features": [
+        {
+          "title": "무료 AI 도구 큐레이션",
+          "desc": "직접 확인한 완전 무료·오픈소스·무료 플랜 도구만 카테고리별로 모았습니다."
+        },
+        {
+          "title": "필터와 검색",
+          "desc": "카테고리·가격 유형 필터와 검색으로 원하는 도구를 빠르게 찾습니다."
+        },
+        {
+          "title": "확인 날짜 표시",
+          "desc": "각 도구의 무료 조건을 확인한 날짜를 함께 보여 줍니다."
+        }
+      ],
+      "notes": [
+        "각 도구의 무료 조건은 바뀔 수 있어, 확인 날짜를 함께 적어 두었습니다."
+      ],
+      "links": {
+        "detail": "https://e0ruv.github.io/airadar/"
+      },
+      "cta": {
+        "detail": "무료로 열기"
+      }
+    }
+  ]
+}
