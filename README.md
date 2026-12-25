@@ -61,14 +61,16 @@ work/                 로컬 테스트/스크린샷 (gitignore — 저장소에�
 
 ## 검증
 
-- **로컬 Playwright(`work/test_store.py local`)**: 228/228 통과 — `work/`는 `.gitignore` 대상.
-  - 데스크톱 1440×900 · 모바일 390×844 · 좁은 화면 320×568에서 가로 오버플로 0(`scrollWidth <= innerWidth`), 콘솔/페이지 에러 0, 실패 요청 0.
+- **로컬 Playwright(`work/test_store.py local`)**: 235/235 통과 — `work/`는 `.gitignore` 대상.
+  - 데스크톱 1440×900 · 모바일 390×844 · 좁은 화면 320×568에서 가로 오버플로 0(`scrollWidth <= innerWidth`), 콘솔/페이지 에러 0, 실패 요청 0, 흰 본문 배경(`rgb(255, 255, 255)`).
+  - 라이트 락 정적 검사: CSS·아트워크에 gradient 0건, `text-transform`/`uppercase` 0건, 다크 배경 토큰(`#09090d`·`#07070c`) 0건.
   - 필터 5종 카드 수(8/3/3/1/1)와 `aria-pressed`, 카테고리 일치, 필터 후 오버플로 0.
   - RVC 모달: 공개 Polar 링크 정확히 1개 + 문구 `구독하기 (테스트 모드)`, 상세 링크, 가격 안내 `월 ₩11,900 · Polar 결제 심사 중(테스트 모드)`, 특징 4개. DOM·저장소 어디에도 비공개 파트너 링크는 없음(저장소 전체 grep 0건).
   - 무료 5종 모달 링크(href) 검증, 출시 준비 중 2종은 결제 링크 0 + 비활성 버튼, 목업은 ORVELL 미리보기 링크.
   - 모달 열기/닫기(Esc · 닫기 버튼 · 배경 클릭), 열기 시 포커스 이동, 닫은 뒤 포커스 복원, 모달 높이가 뷰포트 안에 들어옴.
   - 저장소 전체 grep으로 비공개 Polar 접두사 0건, 허용 호스트(`e0ruv.github.io`, `github.com`, `buy.polar.sh`) 외 외부 링크 0건.
-- **라이브 Playwright(`work/test_store.py live`)**: 배포 후 같은 스위트를 `https://e0ruv.github.io/dropshelf/`에 대해 실행하고, 라이브 스크린샷을 `work/`에 저장합니다:
+- **라이브 Playwright(`work/test_store.py live`)**: 198/198 통과 — `https://e0ruv.github.io/dropshelf/` (GitHub Pages `built`, HTTP 200, 커밋 `ec13eb5`). 같은 스위트를 실제 배포 URL에 대해 실행하고 라이브 스크린샷을 저장했습니다:
   - `work/live-mobile-home.png` (390×844)
   - `work/live-desktop-home.png` (1440×900)
   - `work/live-mobile-modal.png` (390×844, RVC 모달)
+- 연결된 사이트 HTTP 상태(2026-12-25): enp-rvc · wavekit · enp-piggy · enp-travel · enp-spend · airadar · orvell 모두 200.
